@@ -1,12 +1,35 @@
 # capacitor-plugin-status-bar
 
-Capacitor status bar
+**A Capacitor plugin for the status bar and navigation bar on iOS and Android.** Set the status bar color and light or dark
+style, show or hide the status bar and the Android navigation bar, let web content extend behind the status bar on iOS, and
+read the safe area insets.
+
+Requires Capacitor 8 or later.
 
 ## Install
 
 ```bash
 npm install capacitor-plugin-status-bar
 npx cap sync
+```
+
+## Usage
+
+```typescript
+import { CapacitorStatusBar, Style } from 'capacitor-plugin-status-bar';
+
+// Status bar color
+await CapacitorStatusBar.setStyle({ style: Style.CUSTOM, color: '#1E40AF' });
+
+// Light or dark style
+await CapacitorStatusBar.setStyle({ style: Style.DARK });
+
+// Hide the status bar and navigation bar, then show them again
+await CapacitorStatusBar.hide();
+await CapacitorStatusBar.show();
+
+// Safe area insets, in CSS pixels
+const { top, bottom } = await CapacitorStatusBar.getSafeAreaInsets();
 ```
 
 ## Configuration

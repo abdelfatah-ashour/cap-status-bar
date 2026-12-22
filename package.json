@@ -1,7 +1,7 @@
 {
   "name": "capacitor-plugin-status-bar",
   "version": "2.0.15",
-  "description": "Capacitor plugin for managing the status bar style, visibility, and color on iOS and Android. Control overlay modes, background colors, and appearance for native mobile applications.",
+  "description": "Capacitor status bar and navigation bar plugin for iOS and Android: set colors and light or dark style, show or hide the bars, and read safe area insets.",
   "main": "dist/plugin.cjs.js",
   "module": "dist/esm/index.js",
   "types": "dist/esm/index.d.ts",
@@ -17,35 +17,34 @@
   ],
   "author": "Abdelfattah Ashour",
   "license": "MIT",
-  "homepage": "https://github.com/abdelfatah-ashour/cap-status-bar#readme",
+  "homepage": "https://github.com/abdelfatah-ashour/capacitor-plugin-status-bar#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/abdelfatah-ashour/cap-status-bar.git"
+    "url": "git+https://github.com/abdelfatah-ashour/capacitor-plugin-status-bar.git"
   },
   "bugs": {
-    "url": "https://github.com/abdelfatah-ashour/cap-status-bar/issues"
+    "url": "https://github.com/abdelfatah-ashour/capacitor-plugin-status-bar/issues"
   },
   "keywords": [
     "capacitor",
     "capacitor-plugin",
-    "capacitor-community",
-    "plugin",
-    "native",
+    "ionic",
     "status-bar",
     "statusbar",
-    "android",
-    "ios",
-    "mobile",
-    "ionic",
-    "cordova",
-    "hybrid-app",
-    "native-bridge",
-    "mobile-app",
-    "status-bar-style",
     "status-bar-color",
-    "overlay",
+    "status-bar-style",
+    "navigation-bar",
+    "safe-area",
+    "safe-area-insets",
+    "edge-to-edge",
     "immersive",
-    "navigation-bar"
+    "fullscreen",
+    "overlay",
+    "dark-mode",
+    "ios",
+    "android",
+    "mobile",
+    "native"
   ],
   "scripts": {
     "verify": "npm run verify:ios && npm run verify:android && npm run verify:web",
